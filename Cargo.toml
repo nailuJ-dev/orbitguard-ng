@@ -2,6 +2,7 @@
 resolver = "2"
 members = [
   "crates/orbitguard-core",
+  "crates/orbitguard-cli",
 ]
 
 [workspace.package]
